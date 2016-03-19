@@ -28,6 +28,7 @@ Des notifications sont effectuées aux utilisateurs dès qu'un co-vayageur est d
 Andando est actuellement disponible en téléchargement gratuit sur la play store google [ici](https://play.google.com/store/apps/details?id=dev.cityway.andando)
 
 # PRESENTATION DE L'APPLICATION
+![Andando](http://192.99.13.36/andandoo/images/all4.PNG)
 
 ![Andando](http://192.99.13.36/andandoo/images/s1.jpg)
 
