@@ -22,7 +22,7 @@ L'application fonctionne en temps réel et permet de co-voyager sur tous vos typ
 
 Andando met en relation les conducteurs et les passagers grâce à des algorithmes en fonction de leur trajet défini.
 
-Des notifications sont effectuées aux utilisateurs dès qu'un co-vayageur est disponible pour notre trajet.
+Des notifications sont envoyées aux utilisateurs dès qu'un co-vayageur est disponible pour notre trajet.
 
 # TELECHARGEMENT
 Andando est actuellement disponible en téléchargement gratuit sur la play store google [ici](https://play.google.com/store/apps/details?id=dev.cityway.andando)
