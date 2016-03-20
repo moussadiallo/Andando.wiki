@@ -15,10 +15,14 @@ Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.
 
 
 # DESCRIPTION
-A chaque fois qu'il y a nécessité de vous déplacer, vous vous êtes certainement posés la question à savoir « s'il y a une voiture à proximité allant en direction de ma destination ». Andando est l’application de covoiturage idéale qui révolutionne le transport en luttant contre les émissions excessives de gaz à effet de serre en aidant à réduire le nombre de voitures sur les routes. 
-Outre son impact écologique, covoiturer avec Andando vous permet de faire des économies substantielles en ce sens que vous pouvez décider de faire partager vos frais de voyage avec vos covoitureurs. 
-L'application fonctionne en temps réel et permet de covoiturer sur tous vos types de trajets: domicile-travail, entre ville, occasionnel. C'est efficace, économique et convivial ! 
-Andando met en relation les conducteurs et les passagers grâce à des algorithmes en fonction de leur trajet défini. Un système de  notifications sobre et non envahissant a été mis en place afin de vous prévenir des opportunités de covoiturage.
+Les prix des transports et de l’énergie ne cessent d’augmenter, avec pour conséquence des dépenses considérables. Fort heureusement, l’esprit de partage est tout aussi fort.  
+Andando est l’une des premières applications de covoiturage au Sénégal à pouvoir proposer une solution concrète aux problèmes liés aux émissions excessives de gaz à effet de serre, en aidant à réduire le nombre de voitures sur les routes.   
+Outre son impact écologique, covoiturer avec Andando vous permet de faire des économies substantielles car il vous permet, entre autres, de partager vos frais de voyage avec vos covoitureurs.   
+L'application fonctionne en temps réel et permet de covoiturer sur tous vos types de trajets: domicile-travail, de ville en ville, occasionnel. C'est efficace, économique et convivial !   
+Andando met en relation les conducteurs et les passagers grâce à des algorithmes complexes en fonction de leur trajet. Un système de  notifications sobre et non envahissant a été mis en place afin de vous prévenir des opportunités de covoiturage.  
+Un chat direct permet aux utilisateurs de rentrer en contact, de planifier les horaires et le lieu de leur rendez-vous.
+Après avoir covoituré, les passagers ont la possibilité de noter et de faire des commentaires sur les conducteurs et vice-versa. 
+
 
 
 # TELECHARGEMENT
