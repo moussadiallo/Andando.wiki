@@ -11,7 +11,7 @@ Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.
 
 
 # L'EQUIPE
-![Andando](http://192.99.13.36/andandoo/images/equipe1.PNG)
+![Andando](https://192.99.13.36/andandoo/images/equipe1.PNG)
 
 
 # DESCRIPTION
@@ -29,7 +29,6 @@ Après avoir covoituré, les passagers ont la possibilité de noter et de faire 
 Andando est actuellement disponible en téléchargement gratuit sur la play store google [ici](https://play.google.com/store/apps/details?id=dev.cityway.andando)
 
 # PRESENTATION DE L'APPLICATION
-![Andando](http://192.99.13.36/andandoo/images/all4.PNG)
+![Andando](https://www.andando.sn)
 
-![Andando](http://192.99.13.36/andandoo/images/s1.jpg)
 
