@@ -2,7 +2,7 @@
 
 ![Andando](http://192.99.13.36/andandoo/images/coverRSF.png)
 
-Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.html).
+Visitez la [page de présentation de Andando](https://andando.sn) .
 
 # CONTACT
 + citywaydev@gmail.com  +221 77 278 95 13
@@ -29,6 +29,6 @@ Après avoir covoituré, les passagers ont la possibilité de noter et de faire 
 Andando est actuellement disponible en téléchargement gratuit sur la play store google [ici](https://play.google.com/store/apps/details?id=dev.cityway.andando)
 
 # PRESENTATION DE L'APPLICATION
-![Andando](https://www.andando.sn)
+![Andando](https://andando.sn)
 
 
